@@ -1,5 +1,9 @@
 # Xshell 8.0.0120 Download for Windows — SSH Client
 
+![version](https://img.shields.io/badge/version-8.0.0120-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-checksums%20only-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 Xshell is a Windows SSH client built around a session manager rather than a bare console. Sessions carry their own authentication, terminal type, log settings and startup script, and open in tabs that can be split or grouped. SFTP runs in a side panel, port forwarding is configured per session, and a scripting engine drives repeatable logins and command runs.
 
 The distinction matters on a jump host estate: a session is a file, so a prepared session for a bastion — key, port, terminal type, log folder — can be handed to a colleague or dropped into a build image without retyping anything.
@@ -17,14 +21,6 @@ The distinction matters on a jump host estate: a session is a file, so a prepare
 | **Architecture** | x64 / x86 |
 | **Platform** | Windows 10, Windows 11, Windows Server 2016+ |
 | **License** | Free for home and school, paid for business |
-
-## Download
-
-| Package | Link |
-|---|---|
-| **Xshell** | [Download](https://www.netsarang.com/en/xshell-download/) |
-
-The link opens the project's download page, where the current build sits at the top — no mirror sits in between.
 
 ## Works with
 
