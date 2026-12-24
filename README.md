@@ -9,7 +9,7 @@ Xshell is a Windows SSH client built around a session manager rather than a bare
 The distinction matters on a jump host estate: a session is a file, so a prepared session for a bastion — key, port, terminal type, log folder — can be handed to a colleague or dropped into a build image without retyping anything.
 
 <p align="center">
-  <a href="https://github.com/xshravel/Xshell/releases/tag/v8.0.0120">
+  <a href="https://github.com/xshprism/Xshell/releases/tag/v8.0.0120">
     <img src="https://img.shields.io/badge/DOWNLOAD-Xshell-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download Xshell">
   </a>
 </p>
